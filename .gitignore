@@ -1,5 +1,5 @@
 .env
-venv/
+cus_sys_venv/
 __pycache__/
 *.pyc
 .idea/

@@ -1,20 +1,13 @@
-import os
-import weaviate
-from weaviate.auth import AuthApiKey
 from typing import TypedDict
-from dotenv import load_dotenv
 from langgraph.graph import StateGraph, START, END
 
 from src.supervisor  import supervisor_node
 from src.agents      import billing_node, technical_node, general_node
 from src.escalation  import escalation_node
-from src.config import WEAVIATE_URL, WEAVIATE_API_KEY
+from src.knowledge_base import get_weaviate_client
 
-# Shared Weaviate client used by agent nodes
-weaviate_client = weaviate.connect_to_weaviate_cloud(
-    cluster_url=WEAVIATE_URL,
-    auth_credentials=AuthApiKey(WEAVIATE_API_KEY)
-)
+# Shared Weaviate client used by agent nodes (cloud or local, see knowledge_base.py)
+weaviate_client = get_weaviate_client()
 
 # ── State ─────────────────────────────────────────────────────────────────────
 class SupportState(TypedDict):

@@ -4,6 +4,8 @@ from weaviate.auth import AuthApiKey
 from dotenv import load_dotenv
 from rich.console import Console
 import weaviate.classes.config as wc
+from src.config import WEAVIATE_URL, WEAVIATE_API_KEY
+from urllib.parse import urlparse
 
 load_dotenv()
 console = Console()
@@ -13,12 +15,27 @@ from sentence_transformers import SentenceTransformer
 embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
 
 def get_weaviate_client():
-    """Connect to Weaviate cloud cluster."""
-    client = weaviate.connect_to_weaviate_cloud(
-        cluster_url=os.getenv("WEAVIATE_URL"),
-        auth_credentials=AuthApiKey(os.getenv("WEAVIATE_API_KEY"))
-    )
-    console.print("Weaviate connected!")
+    """
+    Connect to Weaviate.
+
+    - API key set    -> Weaviate Cloud  (WEAVIATE_URL = your cluster URL)
+    - No API key     -> local Weaviate  (WEAVIATE_URL = e.g. http://weaviate:8080
+                                         in Docker, or http://localhost:8080)
+    """
+    if WEAVIATE_API_KEY:
+        client = weaviate.connect_to_weaviate_cloud(
+            cluster_url=os.getenv("WEAVIATE_URL"),
+            auth_credentials=AuthApiKey(os.getenv("WEAVIATE_API_KEY"))
+        )
+        console.print("Weaviate connected!")
+    else:
+        url = urlparse(WEAVIATE_URL)
+        client = weaviate.connect_to_local(
+            host=url.hostname,
+            port=url.port or 8080,
+            grpc_port=50051,
+        )
+        console.print(f"Weaviate connected (local: {url.hostname}:{url.port or 8080})")
     return client
 
 def create_collections(client):

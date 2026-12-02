@@ -2,7 +2,7 @@ import os
 from dotenv import load_dotenv
 
 load_dotenv()
-def get_secret(key: str) -> str:
+def get_secret(key: str, required: bool = True):
     """Get secret from Streamlit Cloud or local .env"""
     # Try Streamlit secrets first
     try:
@@ -18,11 +18,16 @@ def get_secret(key: str) -> str:
     if value:
         return value
 
+    if not required:
+        return None
+
     raise ValueError(f"Secret '{key}' not found in Streamlit secrets or .env file")
 
 
 ANTHROPIC_API_KEY = get_secret("ANTHROPIC_API_KEY")
 WEAVIATE_URL = get_secret("WEAVIATE_URL")
-WEAVIATE_API_KEY = get_secret("WEAVIATE_API_KEY")
+# Optional: only Weaviate Cloud needs a key. With no key, we connect to a
+# local Weaviate (e.g. the "weaviate" container in docker-compose).
+WEAVIATE_API_KEY = get_secret("WEAVIATE_API_KEY", required=False)
 SUPABASE_URL = get_secret("SUPABASE_URL")
 SUPABASE_KEY = get_secret("SUPABASE_KEY")
