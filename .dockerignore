@@ -1,0 +1,18 @@
+# Never copy secrets into an image
+.env
+.streamlit/secrets.toml
+
+# Local Python environments (large, and built for macOS, not Linux)
+cus_sys_venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Not needed to run the app
+.git/
+.idea/
+evals/
+
+# NOTE: data/ is NOT ignored here: it holds the FAQ files
+# that scripts/seed_knowledge_base.py loads into Weaviate.
