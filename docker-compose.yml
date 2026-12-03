@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------
+# Multi-Agent Customer Support: the whole system with one command
+#
+#   docker compose up --build
+#
+# Starts 3 services, in this order:
+#   1. weaviate : local vector database (data kept in a volume)
+#   2. seed     : loads the FAQ files into Weaviate once, then exits
+#   3. app      : the Streamlit app  ->  http://localhost:8501
+# Supabase and the Claude API stay in the cloud (keys come from .env).
+# ---------------------------------------------------------------
+
+services:
+
+  # 1. Local Weaviate vector database
+  weaviate:
+    image: cr.weaviate.io/semitechnologies/weaviate:1.40.5
+    command: ["--host", "0.0.0.0", "--port", "8080", "--scheme", "http"]
+    ports:
+      - "8080:8080"     # REST API (also lets you reach it from your Mac)
+      - "50051:50051"   # gRPC (the Python client v4 needs this)
+    environment:
+      AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED: "true"   # local only: no API key
+      PERSISTENCE_DATA_PATH: /var/lib/weaviate
+      DEFAULT_VECTORIZER_MODULE: none                   # we embed with MiniLM ourselves
+      CLUSTER_HOSTNAME: node1
+    volumes:
+      - weaviate-data:/var/lib/weaviate                 # keep data between restarts
+    healthcheck:                                        # "ready" = can accept requests
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider",
+             "http://localhost:8080/v1/.well-known/ready"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # 2. One-time job: load the FAQ files (skips if already loaded)
+  seed:
+    build: .
+    image: customer-support
+    command: ["python", "scripts/seed_knowledge_base.py"]
+    env_file: .env
+    environment:
+      WEAVIATE_URL: http://weaviate:8080   # "weaviate" = the service name above
+      WEAVIATE_API_KEY: ""                 # empty = use local Weaviate, not the cloud
+    depends_on:
+      weaviate:
+        condition: service_healthy         # wait until Weaviate is ready
+
+  # 3. The Streamlit app
+  app:
+    build: .
+    image: customer-support
+    env_file: .env
+    environment:
+      WEAVIATE_URL: http://weaviate:8080
+      WEAVIATE_API_KEY: ""
+    ports:
+      - "8501:8501"
+    depends_on:
+      seed:
+        condition: service_completed_successfully   # start only after seeding worked
+    restart: unless-stopped
+
+volumes:
+  weaviate-data:
