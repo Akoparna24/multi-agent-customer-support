@@ -38,6 +38,15 @@ def get_escalated_tickets() -> list:
     return response.data
 
 
+def get_ticket(ticket_id: str) -> dict | None:
+    """Return one escalated ticket by ID, or None if it doesn't exist."""
+    response = supabase.table("escalated_tickets")\
+        .select("*")\
+        .eq("id", ticket_id)\
+        .execute()
+    return response.data[0] if response.data else None
+
+
 def resolve_ticket(ticket_id: str) -> bool:
     """Mark a ticket as resolved in Supabase."""
     supabase.table("escalated_tickets")\
@@ -46,6 +55,7 @@ def resolve_ticket(ticket_id: str) -> bool:
         .execute()
     console.print(f"Ticket {ticket_id} resolved!")
     return True
+
 
 def escalation_node(state: dict) -> dict:
     """LangGraph node — escalates low confidence tickets."""
