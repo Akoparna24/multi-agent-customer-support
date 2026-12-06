@@ -23,7 +23,7 @@ Decide if this is:
 A) A genuine support ticket that needs to be routed to a specialist
 B) A casual conversational reply (like greetings, thanks, yes/no responses, goodbye)
 
-If A — reply with exactly: TICKET
+If A — reply with only the single word TICKET, with nothing before or after it
 If B — reply with a short, friendly conversational response (1-2 sentences max)"""
 
     response = anthropic_client.messages.create(
@@ -34,7 +34,7 @@ If B — reply with a short, friendly conversational response (1-2 sentences max
 
     reply = response.content[0].text.strip()
 
-    if reply.upper() == "TICKET":
+    if reply.upper().startswith("TICKET"):
         return True, ""
     return False, reply
 

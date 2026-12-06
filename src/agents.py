@@ -1,7 +1,7 @@
 import anthropic
-from src.knowledge_base import search_documents, embedding_model
 from rich.console import Console
 from src.config import ANTHROPIC_API_KEY
+from src import mcp_client
 
 console = Console()
 
@@ -9,14 +9,15 @@ client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
 MODEL = "claude-haiku-4-5"
 CONFIDENCE_THRESHOLD = 0.5
 
-def run_agent(weaviate_client, ticket: str, domain: str) -> dict:
+def run_agent(ticket: str, domain: str) -> dict:
     """
     Run a specialist agent for a given domain.
-    Searches Weaviate, generates answer, returns confidence score.
+    Searches the knowledge base (via the MCP server), generates an answer,
+    and returns a confidence score.
     """
 
-    # Step 1 — Retrieve relevant chunks from Weaviate
-    chunks = search_documents(weaviate_client, ticket, domain=domain, limit=3)
+    # Step 1 — Retrieve relevant chunks via the MCP server's search tool
+    chunks = mcp_client.search_knowledge_base(ticket, domain=domain, limit=3)
 
     if not chunks:
         return {
@@ -78,8 +79,7 @@ Instructions:
 
 def billing_node(state: dict) -> dict:
     """LangGraph node — handles billing tickets."""
-    from src.graph import weaviate_client
-    result = run_agent(weaviate_client, state["ticket"], "billing")
+    result = run_agent(state["ticket"], "billing")
     return {
         "answer":     result["answer"],
         "confidence": result["confidence"],
@@ -90,8 +90,7 @@ def billing_node(state: dict) -> dict:
 
 def technical_node(state: dict) -> dict:
     """LangGraph node — handles technical tickets."""
-    from src.graph import weaviate_client
-    result = run_agent(weaviate_client, state["ticket"], "technical")
+    result = run_agent(state["ticket"], "technical")
     return {
         "answer":     result["answer"],
         "confidence": result["confidence"],
@@ -102,12 +101,24 @@ def technical_node(state: dict) -> dict:
 
 def general_node(state: dict) -> dict:
     """LangGraph node — handles general tickets."""
-    from src.graph import weaviate_client
-    result = run_agent(weaviate_client, state["ticket"], "general")
+    result = run_agent(state["ticket"], "general")
     return {
         "answer":     result["answer"],
         "confidence": result["confidence"],
         "agent_used": "general",
         "context":    result["context"],
         "escalated":  result["confidence"] < CONFIDENCE_THRESHOLD,
+    }
+
+def escalation_node(state: dict) -> dict:
+    """LangGraph node — escalates low confidence tickets (via the MCP server)."""
+    mcp_client.create_escalation(
+        ticket=state["ticket"],
+        domain=state["category"],
+        reason=f"Low confidence: {state['confidence']}",
+        context=[chunk["content"] for chunk in state.get("context", [])],
+    )
+    return {
+        "answer":    "Your ticket has been escalated to our human support team. We will get back to you within 24 hours.",
+        "escalated": True,
     }

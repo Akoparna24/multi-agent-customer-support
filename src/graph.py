@@ -2,12 +2,7 @@ from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
 
 from src.supervisor  import supervisor_node
-from src.agents      import billing_node, technical_node, general_node
-from src.escalation  import escalation_node
-from src.knowledge_base import get_weaviate_client
-
-# Shared Weaviate client used by agent nodes (cloud or local, see knowledge_base.py)
-weaviate_client = get_weaviate_client()
+from src.agents      import billing_node, technical_node, general_node, escalation_node
 
 # ── State ─────────────────────────────────────────────────────────────────────
 class SupportState(TypedDict):

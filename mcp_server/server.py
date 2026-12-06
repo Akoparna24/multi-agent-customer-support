@@ -92,7 +92,9 @@ def search_knowledge_base(query: str, domain: Domain, limit: int = 3) -> list[Se
 
 
 @mcp.tool()
-def create_escalation(ticket: str, domain: Domain, reason: str) -> EscalationCreated:
+def create_escalation(
+    ticket: str, domain: Domain, reason: str, context: list[str] | None = None
+) -> EscalationCreated:
     """
     Escalate a customer ticket to the human support team.
 
@@ -101,10 +103,12 @@ def create_escalation(ticket: str, domain: Domain, reason: str) -> EscalationCre
     - ticket: the customer's full message
     - domain: billing, technical or general
     - reason: why it needs a human, in one sentence
+    - context: optional knowledge-base entries already found, so staff can
+               see what the agent looked at
 
     Returns the new ticket's ID and status.
     """
-    escalated = escalate_ticket(ticket=ticket, domain=domain, context=[], reason=reason)
+    escalated = escalate_ticket(ticket=ticket, domain=domain, context=context or [], reason=reason)
     return EscalationCreated(ticket_id=escalated["id"], status=escalated["status"])
 
 

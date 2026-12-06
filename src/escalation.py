@@ -55,17 +55,3 @@ def resolve_ticket(ticket_id: str) -> bool:
         .execute()
     console.print(f"Ticket {ticket_id} resolved!")
     return True
-
-
-def escalation_node(state: dict) -> dict:
-    """LangGraph node — escalates low confidence tickets."""
-    escalate_ticket(
-        ticket=state["ticket"],
-        domain=state["category"],
-        context=state["context"],
-        reason=f"Low confidence: {state['confidence']}"
-    )
-    return {
-        "answer":    "Your ticket has been escalated to our human support team. We will get back to you within 24 hours.",
-        "escalated": True,
-    }

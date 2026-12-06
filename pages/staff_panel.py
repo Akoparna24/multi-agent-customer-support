@@ -1,6 +1,6 @@
 import streamlit as st
 import streamlit_authenticator as stauth
-from src.escalation import get_escalated_tickets, resolve_ticket
+from src.mcp_client import list_escalations, resolve_escalation
 
 st.set_page_config(
     page_title="Staff Panel",
@@ -57,7 +57,7 @@ st.divider()
 if st.button("🔄 Refresh"):
     st.rerun()
 
-pending = get_escalated_tickets()
+pending = list_escalations()
 
 if not pending:
     st.success("✅ No pending escalated tickets!")
@@ -70,17 +70,17 @@ else:
             col1, col2 = st.columns([4, 1])
 
             with col1:
-                st.markdown(f"### 🎫 Ticket ID: `{t['id']}`")
+                st.markdown(f"### 🎫 Ticket ID: `{t['ticket_id']}`")
                 st.markdown(f"**Domain:** {t['domain'].capitalize()}")
                 st.markdown(f"**Customer message:** {t['ticket']}")
                 st.markdown(f"**Reason escalated:** {t['reason']}")
-                st.markdown(f"**Time:** {t['timestamp']}")
+                st.markdown(f"**Time:** {t['created']}")
 
             with col2:
                 st.write("")
                 st.write("")
-                if st.button("✅ Resolve", key=f"resolve_{t['id']}"):
-                    resolve_ticket(t["id"])
+                if st.button("✅ Resolve", key=f"resolve_{t['ticket_id']}"):
+                    resolve_escalation(t["ticket_id"])
                     st.success("Resolved!")
                     st.rerun()
 

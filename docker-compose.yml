@@ -3,10 +3,12 @@
 #
 #   docker compose up --build
 #
-# Starts 3 services, in this order:
-#   1. weaviate : local vector database (data kept in a volume)
-#   2. seed     : loads the FAQ files into Weaviate once, then exits
-#   3. app      : the Streamlit app  ->  http://localhost:8501
+# Starts 4 services, in this order:
+#   1. weaviate   : local vector database (data kept in a volume)
+#   2. seed       : loads the FAQ files into Weaviate once, then exits
+#   3. mcp-server : MCP tools over HTTP (the only service that talks to
+#                   Weaviate and Supabase)  ->  http://localhost:8000/mcp
+#   4. app        : the Streamlit app (uses the MCP tools)  ->  http://localhost:8501
 # Supabase and the Claude API stay in the cloud (keys come from .env).
 # ---------------------------------------------------------------
 
@@ -47,19 +49,41 @@ services:
       weaviate:
         condition: service_healthy         # wait until Weaviate is ready
 
-  # 3. The Streamlit app
+  # 3. MCP server: search + escalation tools over HTTP
+  mcp-server:
+    build: .
+    image: customer-support
+    command: ["python", "mcp_server/server.py"]
+    env_file: .env
+    environment:
+      WEAVIATE_URL: http://weaviate:8080
+      WEAVIATE_API_KEY: ""
+      MCP_HOST: 0.0.0.0                    # reachable by the app container
+      MCP_PORT: "8000"
+    ports:
+      - "8000:8000"                        # also lets Inspector / Claude Desktop connect
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    healthcheck:                           # "ready" = accepting connections on port 8000
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('localhost', 8000), 2)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # 4. The Streamlit app (reaches Weaviate and Supabase only through MCP)
   app:
     build: .
     image: customer-support
     env_file: .env
     environment:
-      WEAVIATE_URL: http://weaviate:8080
-      WEAVIATE_API_KEY: ""
+      MCP_SERVER_URL: http://mcp-server:8000/mcp   # "mcp-server" = the service name above
     ports:
       - "8501:8501"
     depends_on:
-      seed:
-        condition: service_completed_successfully   # start only after seeding worked
+      mcp-server:
+        condition: service_healthy                  # start only when the tools are ready
     restart: unless-stopped
 
 volumes:
