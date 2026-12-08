@@ -295,7 +295,7 @@ multi_agent_customer_support/
 - Integrated **Supabase PostgreSQL** as a cloud-persistent escalation queue — handles concurrent writes from multiple users without data loss
 - Built **role-based UI** with streamlit-authenticator — separate customer chat and authenticated staff panel
 - Implemented **conversation memory** by passing chat history as context to each graph invocation
-- Built an **evaluation set of 250 labelled tickets** (including real customer messages) and measured the Claude classifier baseline: 95.6% accuracy, 717 ms median latency, $0.15 per 1,000 tickets
+- Built an **evaluation set of 250 labelled tickets** (including tickets rewritten by hand in a casual, angry style) and measured the Claude classifier baseline: 95.6% accuracy, 717 ms median latency, $0.15 per 1,000 tickets
 - **Containerized with Docker Compose** — local Weaviate with health checks, an idempotent seed job, and the app, started in dependency order with one command
 
 ---
