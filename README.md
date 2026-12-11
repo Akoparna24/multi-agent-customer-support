@@ -226,14 +226,21 @@ The ticket classifier is measured on a fixed test set of 250 labelled tickets
 (`evals/data/test_set.csv`), including typos, Hinglish, very short and
 multi-issue messages.
 
-| Metric | Claude Haiku 4.5 (baseline) |
-|---|---|
-| Accuracy | 95.6% (easy 98.4%, hard 88.1%) |
-| Median latency | 717 ms |
-| Cost per 1,000 tickets | $0.15 |
+| Metric | Claude Haiku 4.5 (prompt) | Fine-tuned Qwen3.5-0.8B + LoRA |
+|---|---|---|
+| Accuracy | 95.6% | **96.4%** |
+| Easy tickets | **98.4%** | 97.3% |
+| Hard tickets | 88.1% | **94.0%** |
+| Median latency | 717 ms (API) | 157 ms (GPU) |
+| Cost per 1,000 tickets | $0.15 | No API cost |
 
-Run it yourself: `python evals/run_baseline.py --runs 3`.
-Error analysis: [`evals/BASELINE_NOTES.md`](evals/BASELINE_NOTES.md).
+The fine-tuned model matches Claude overall and does better on hard tickets,
+where the routing tie-breaker rules apply. The two models make almost
+completely different mistakes (1 shared out of 9).
+
+- Fine-tuned model and card: [Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-lora](https://huggingface.co/Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-lora)
+- Baseline: `python evals/run_baseline.py --runs 3`
+- Error analysis: [`evals/BASELINE_NOTES.md`](evals/BASELINE_NOTES.md)
 
 ---
 
