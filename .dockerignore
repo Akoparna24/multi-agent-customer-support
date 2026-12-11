@@ -13,6 +13,6 @@ __pycache__/
 .git/
 .idea/
 evals/
-
+finetune/
 # NOTE: data/ is NOT ignored here: it holds the FAQ files
 # that scripts/seed_knowledge_base.py loads into Weaviate.

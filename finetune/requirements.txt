@@ -1,0 +1,6 @@
+# Only for generating and cleaning fine-tuning data on your Mac
+# (not needed by the app). Install into your venv with:
+#   pip install -r finetune/requirements.txt
+groq==1.7.0
+pandas==3.1.1
+sentence-transformers==6.3.0

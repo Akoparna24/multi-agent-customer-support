@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B + LoRA",
+  "n_tickets": 250,
+  "accuracy": 0.964,
+  "macro_f1": 0.9637,
+  "accuracy_by_difficulty": {
+    "easy": 0.9727,
+    "hard": 0.9403
+  },
+  "accuracy_by_source": {
+    "original": 0.9716,
+    "rewritten": 0.9459
+  },
+  "gpu_latency_ms_p50": 157.3,
+  "confusion_matrix": {
+    "labels": [
+      "billing",
+      "technical",
+      "general"
+    ],
+    "matrix": [
+      [
+        85,
+        0,
+        0
+      ],
+      [
+        1,
+        78,
+        5
+      ],
+      [
+        3,
+        0,
+        78
+      ]
+    ]
+  }
+}
