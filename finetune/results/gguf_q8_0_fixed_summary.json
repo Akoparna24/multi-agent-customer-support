@@ -1,0 +1,43 @@
+{
+  "model": "GGUF q8_0_fixed via llama.cpp server (CPU)",
+  "n_tickets": 250,
+  "accuracy": 0.964,
+  "macro_f1": 0.9637,
+  "accuracy_by_difficulty": {
+    "easy": 0.9727,
+    "hard": 0.9403
+  },
+  "accuracy_by_source": {
+    "original": 0.9716,
+    "rewritten": 0.9459
+  },
+  "cache_prompt": false,
+  "tickets_with_a_label_missing": 37,
+  "cpu_latency_ms_p50": 178.2,
+  "cpu_latency_ms_p95": 194.0,
+  "confusion_matrix": {
+    "labels": [
+      "billing",
+      "technical",
+      "general"
+    ],
+    "matrix": [
+      [
+        85,
+        0,
+        0
+      ],
+      [
+        1,
+        78,
+        5
+      ],
+      [
+        3,
+        0,
+        78
+      ]
+    ]
+  },
+  "same_prediction_as_kaggle": 1.0
+}

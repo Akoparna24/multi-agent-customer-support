@@ -1,6 +1,10 @@
-# Only for generating and cleaning fine-tuning data on your Mac
-# (not needed by the app). Install into your venv with:
+# Only for fine-tuning work on your Mac (not needed by the app).
+# Install into your venv with:
 #   pip install -r finetune/requirements.txt
 groq==1.7.0
 pandas==3.1.1
 sentence-transformers==6.3.0
+scikit-learn==1.9.1
+transformers>=5.27.0   # Qwen3.5 support; same major version as the Kaggle run
+peft>=0.22.0
+requests>=2.32

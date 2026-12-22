@@ -1,0 +1,43 @@
+{
+  "model": "Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-lora (merged), CPU",
+  "machine": "Darwin arm64, 8 threads",
+  "mode": "fast",
+  "n_tickets": 250,
+  "accuracy": 0.964,
+  "macro_f1": 0.9637,
+  "accuracy_by_difficulty": {
+    "easy": 0.9727,
+    "hard": 0.9403
+  },
+  "accuracy_by_source": {
+    "original": 0.9716,
+    "rewritten": 0.9459
+  },
+  "cpu_latency_ms_p50": 3153.4,
+  "cpu_latency_ms_p95": 5701.8,
+  "confusion_matrix": {
+    "labels": [
+      "billing",
+      "technical",
+      "general"
+    ],
+    "matrix": [
+      [
+        85,
+        0,
+        0
+      ],
+      [
+        1,
+        78,
+        5
+      ],
+      [
+        3,
+        0,
+        78
+      ]
+    ]
+  },
+  "same_prediction_as_kaggle": 1.0
+}

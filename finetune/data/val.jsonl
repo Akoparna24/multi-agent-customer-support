@@ -1,0 +1,244 @@
+{"text":"Can you clarify if there's any discount for annual prepaid plans versus monthly billing?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Please explain the main differences between the Basic and Pro plans, especially regarding storage limits and file versioning features.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Hello, I requested a refund for my cancelled Basic subscription three days ago but haven't seen any money back yet. Please advise.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"My card was charged twice for the same subscription renewal, but the app only shows one subscription. I think there's a glitch. Also, I couldn't apply my discount code during checkout.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Hey guys, I paid Rs 199 for the Basic plan on 15th August 2024, but I got charged again on 16th August for the same plan. Please refund the duplicate amount and stop future charges.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I paid for the Pro plan on 28th February and the 500MB additional storage isn't visible. Can you fix it?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I tried to apply a coupon code 'SAVE20' on 22nd April, but my total still shows 499 INR. I want a refund for the extra amount.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Screw this! The discount code I have for 30% off just won't apply. I've already added 10 files, and now I can't finish the payment.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Hey CloudNest, I was mistakenly charged Rs 999 for the Business plan on 30th October 2024, but my plan is still Free. I used my corporate card. Could you please correct the billing and activate the Business plan?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Refund not received","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I was charged extra for tax on my Business subscription even though I'm a GST-registered entity. Need a corrected invoice. The recent push notification about storage limit didn't appear.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I noticed a duplicate charge of ₹499 on my debit card for the Business plan on 10th June. I only intended one subscription.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I cancelled my Free trial upgrade to Basic, but I was still charged Rs 199. I need this amount refunded.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"i changed my payment method to a new credit card, but my last month's charge still shows the old card. can you fix it?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"need info on EMI for business subscription","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I paid for the annual Business plan at Rs 9990, yet the bill shows Rs 999 monthly. Why?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Refund still pending","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"No refund yet","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I saw a 'payment failed' banner, yet my bank shows the debit was processed. Please clarify the status.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Hey, the coupon code CLOUD10 didn't discount my bill at checkout. What's up?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"i was charged for the pro plan last month but the app still shows me the free tier. why am i paying for nothing?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I requested a refund for the accidental purchase of the Basic plan on 5th April, but the amount is still pending. When will it be credited?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I cancelled my Pro subscription on 3rd March but I see a charge of Rs 499 on my card today. Please explain why I was billed after cancellation.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I was on a free trial and just got charged Rs 199 for Basic, but I never confirmed to upgrade. Please explain why this happened.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Damn, I was charged the full Rs 499 for Pro even though I applied the 20% off coupon, what's going on?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"My discount code didn't apply at checkout even though I entered it correctly, please rectify the issue.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I attempted to downgrade to Free, but the system still billed me for the Basic plan; can you fix this?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Refund not received yet for the Basic plan. I submitted the request via app but still see the amount on my card.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I switched from Pro to Basic halfway through the billing cycle, but the charge on my card is still the full Pro amount.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I used the coupon code CLOUD10 for 10% off my yearly plan but the invoice still shows full price of Rs 5999.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I was billed for five seats instead of the three I purchased for my team-please adjust the invoice.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"How can I stop auto-renewal of my Pro plan? I want to cancel it immediately.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I'm a corporate client and need to know the EMI options for multiple Business licenses. Do you support quarterly installments?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Hi team, I was billed Rs 499 for the Pro plan on 4th June 2024, but I don't see any additional storage. The storage bar still says 5GB. Please fix the upgrade and confirm the charge.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I want to know if there's any extra discount if I pay for 2 years upfront, and get a proper receipt afterward.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"mujhe yearly plan ke liye discount mil raha hai ya nahi, confirm kar do","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Our finance team needs the exact date when the next billing cycle will start after we changed our plan on the 15th of this month.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I tried to pay for the Pro plan using UPI but it keeps failing, can you help?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Dear CloudNest Support, I want a GST invoice for my company, Tech Solutions Ltd, 456 Tech Park, Bangalore, GSTIN 29BBBBB0000A1Z9. I upgraded to the Business plan on 18th July 2024 for Rs 4,995. Send the invoice to invoices@techsolutions.com.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"can i use UPI for the yearly plan and get the discount that's advertised?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Our company was billed twice for the same month on the Business plan; the second charge of ₹9,990 appeared on April 15th. We need a refund for the duplicate payment.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Could you confirm whether the EMI option is still available for the annual Basic plan? I'd like to spread the payments over 12 months.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I bought the annual Basic plan, but my bill still shows the monthly price. The discount wasn't applied even though I chose annual.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I was charged extra tax on my invoice - is that refundable?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Please confirm the price difference between the annual and monthly plans for the Basic subscription, and whether there's a discount for paying yearly.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I was charged Rs 499 for the Pro plan even though I had applied the promotional discount code SAVE20. Please issue a refund for the difference.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Hey, could you shift my billing cycle to the 15th of each month? The current date clashes with my salary deposit.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Can you tell me the expected timeframe for a refund after I cancel a yearly Business subscription? I need to plan our cash flow.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I purchased the Basic plan last week, but my bill shows the old rate. I was told I'd get a 15% discount for annual billing, yet the invoice is still at Rs 199 per month.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Refund not received yet. I requested it two weeks ago for the Basic plan, but my balance still shows the charge.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Why the extra fee?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I've been waiting for my refund from the cancelled Business plan for a week now. The amount still isn't in my account.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I tried using PayPal to pay for the Pro tier, but the payment never went through and I'm being charged a failed transaction fee. What should I do?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"i tried applying promo code SAVE20 but it didnt work, wtf is wrong?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I attempted to change my payment method to UPI on the billing page, but the page kept loading forever. How can I update my payment info?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I used the discount code NEWUSER but the total didn't change. I also got charged twice for my subscription, so there are two problems here.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Just cancelled, still got charged. Send proof of cancellation and refund.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Refund please","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I was on the free trial until 12th March and today I see a charge of ₹199 on my credit card on 13th March. I didn't cancel the trial and was surprised by the subscription fee.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"My team has 10 users but I see charges for 15 seats on my invoice. Could you investigate the overbilling?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"i bought the pro plan with a promo code, but my account still says it's the regular price. I was charged the full amount.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I entered promo code 10OFF, but it still shows 499. I think the discount didn't apply, and also I got charged twice for the Pro plan.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Help me change my payment method from card to PayPal, and give me the updated billing details.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"My account shows I was charged Rs 499 for Pro, but I only wanted the Basic plan; please correct this and refund the difference.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"why is my invoice in USD not INR","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Please issue a GST invoice for the last payment I made, including our corporate details.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I love the service but I need to know how to shift my billing cycle to align with my payday. Is it possible to move the date?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Can I move my billing date from the 3rd to the 25th of each month? Our accounting software prefers month-end dates.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I am so annoyed that the promo code I copy pasted from your website isn't working at all. I've read the terms and it should work, so why is it saying invalid?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Need a receipt for the free plan upgrade I did via UPI.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"My credit card was declined twice, but I see a pending ₹199 hold","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"There's a mysterious Rs 999 charge on my bank statement last week. I don't recall buying anything.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I was overcharged by ₹300 on 20th April. I paid ₹199 for Basic but the app shows ₹499. Please refund the difference.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I was expecting a 20% discount on the annual plan, but my bill shows no discount applied. What happened?","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I need a formal invoice for the Pro subscription I purchased on 12-02-2024, including GST number, for my records.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I attempted to upgrade to Pro using my debit card on 08-06-2024, but after the upgrade the app still shows me on the Free plan and I see a charge. Please fix this and refund the amount.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"pls cancel my subscription for the pro plan before it renews next week. i dont want to pay again.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Mujhe lagta hai mera downgrade ka charge galat aa raha hai, maine last week Basic se Free kar diya tha par abhi bhi Rs 199 charge ho raha hai.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I tried to pay for the Pro plan using PayPal, but the app kept showing an error page. The payment never went through, yet I see a pending charge. Please resolve and refund if needed.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I was promised a 30-day free trial for Pro but got charged immediately. I want a refund for the first month. The settings page is also not scrolling properly on my tablet.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I'm interested in upgrading from the Basic to the Pro tier next week; will I be billed prorated for the remaining days of my current month?","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I want a refund for the charge because the coupon code didn't apply. The discount was a deal that was advertised for the whole month.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I was billed 999 rupees for a single user, but I have 3 users on my Business plan. The invoice shows the wrong total and the plan is still not activated.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Good afternoon! I was on a 30-day free trial until 1st February 2025 and was just about to cancel, but I got charged Rs 199 automatically. I didn't intend to subscribe. Please process a refund and cancel my trial.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"We have not received the refund for the cancelled Business subscription that was processed on April 1st. The amount of ₹9,990 is still pending.","label":"billing","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I signed up for the annual Pro plan with EMI but was billed the full amount upfront. This is not what I agreed to. Please adjust and refund. The file preview sometimes shows corrupted thumbnails.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"The promo code I entered is being rejected. I want a refund or at least a discount applied. I can't pay full price.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"i got charged twice for the same plan","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"The EMI option for the annual Business plan isn't showing up even though I selected it. I need the correct amount billed. The sync indicator flickers constantly.","label":"billing","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I'm frustrated-my phone keeps crashing every time I open CloudNest. Is there any fix you can suggest?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"do i have to be over 18 to create a cloudnest account? i am 16 and want to try it out","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Good morning, can you tell me if there's a way to download all my data in a single archive from the web portal?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Could you explain who actually founded CloudNest? I've heard different stories and I'd like to know the truth.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I need to upload a new profile picture. Where can I do that from my mobile app?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Is there a desktop client for Windows or macOS, or do I have to use the browser?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"u know the new policy changes? i heard something about data being shared with third parties. what does that mean?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Need a full backup of my account, including shared folder permissions, for my records. What steps should I follow?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Can I receive notifications about data protection updates via SMS instead of email?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"If I don't open my account for a year, does CloudNest delete my files or just lock the account? I need to plan ahead.","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Hello, I'm interested in learning about partnership opportunities with CloudNest. We run a SaaS startup in Bengaluru and think a collaboration could be beneficial. Please let me know the right contact.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Could you guide me on how to update my email address in my CloudNest profile?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Do you have a WhatsApp number for quick queries? I'd prefer that over email.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I have updated my phone number but it still shows the old one. Please help me fix it.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I am curious about the policy regarding accounts that have not been accessed for 18 months; will they be suspended?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Need support contact info.","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I've got an idea for a new feature: a quick sharing link that expires after 24 hours. Would you consider it?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Hey there! Can you tell me how I can change my profile picture? I'm using the iOS app on my iPhone 13 and want to upload a new photo.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"u know how to change the password? i just wanna update it","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Could you let me know what your customer support hours are during the upcoming Diwali holidays?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Hey guys, could you let me know what your support hours are on holidays? I need to get some urgent files backed up before the end of the week, and I'm not sure if I can reach your team when I'm in a meeting.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Please let me know the legal age for a user to sign up for a free account.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I'm frustrated, I keep getting an error when I try to change my password. I just want to do it from the settings page. Help!","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I'd like to know if CloudNest stores my encrypted files on servers outside India, and what encryption standards you use.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Can I clear all sessions? Like sign out everywhere without doing it one by one?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Please tell me when your support team is available on public holidays, especially during Diwali when many offices are closed. I have an urgent issue with file sharing.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Can I transfer all my CloudNest data to a new account if I am moving to a different corporate domain?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I've noticed that the GDPR settings page is not loading for me. What should I do?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"i want to know if my data is backed up somewhere else. what does cloudnest do with backups?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Can you clarify whether CloudNest shares user data with advertisers or any external services?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Hi there, I'd like to change my password from the settings page - can you confirm the steps?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Please let me know if CloudNest is available as a desktop client as well as a mobile app.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I'm a bit annoyed that the app keeps saying \"unexpected error\" whenever I try to upload a file. What's going on?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I love the app but the UI could use a dark mode toggle, just a suggestion","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I saw a post about a job opening, but the link is broken - where can I apply?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"What is the legal minimum age to use CloudNest in India? I'm not sure if my 12-year-old son can create an account safely.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Is it possible for a teenager aged 16 to have their own CloudNest account, or do they need parental consent?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I would like to enable 2FA, but the option keeps showing as greyed out. What's wrong?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"i just read the terms of service and it's confusing-do you have a short summary of the key points?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I would like to change my password for security reasons. How do I do it in the app?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Hey, I'm interested in a collaboration between CloudNest and my startup. How do I get in touch with your business development team?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I have some suggestions for the app, like adding a dark mode and improving the search bar. how can i give feedback?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Can you tell me how CloudNest complies with GDPR? I want to know what data you hold and how I can delete it.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Where is CloudNest's headquarters located? I'm planning a visit to your Bengaluru office next month.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Please explain how I can change my registered email from the desktop portal.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"is cloudnest available for users under 18? i heard something about age restrictions","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Hi, I'm wondering if you have any regional offices outside India.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"pls explain where exactly cloudnest stores my files - in india or abroad?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I read somewhere that CloudNest might share usage stats with analytics partners. Can you confirm if any personal information is included in that sharing?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Hey CloudNest team, I just want to change my password from settings but I'm not sure where to find the option. Could someone guide me through the steps?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Hello, I'd like to know the official office address of CloudNest for my records.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I was reading through CloudNest's Terms of Service and I'm a bit confused about the section on data retention. Could you explain how long my deleted files stay on your servers after I clear my trash? I'm using the Android app on a Galaxy S21 and I want to be sure my data is not stored longer than necessary.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Hello, I transferred my account from a personal Google Drive to CloudNest and I'd like to know if I need to manually sync each device or if the transfer is automatic across all my devices?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Could you let me know if you're open during public holidays? I might need help then.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Is there an Android app for CloudNest, or is it only a web service?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I'm looking to hide my 'last seen' timestamp from other CloudNest users. How can I turn this off?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Just wanted to share some feedback - the new UI looks clean, but the file-preview loading feels a bit slow on my Android phone.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"We are a media outlet interested in covering CloudNest's recent launch. Please share the PR contact.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Can you guide me on where to find the option to hide my online presence on the desktop client? I'm using Windows 11, version 22H2.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Kindly remove my email from all promotional mailings. I have no interest in the offers and would like a clean inbox.","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Abuse report: another user posted offensive content in shared link","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Do you offer a Windows desktop application, or must I use the browser on my PC?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Could you tell me if there's a FAQ page for general product information?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I'd like to know the policy for terminating user accounts, and what data is retained after account deletion.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Hey, I heard CloudNest has a mobile app-do you have one for Android or iOS?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Mujhe yeh jaan na hai ki mere files kis country ke servers pe store hote hain, privacy ka kya policy hai?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I'm having trouble locating the option to set a default download folder on my iPad. The settings menu seems to lack this choice.","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Could you walk me through updating my profile picture on iOS?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"What's the age limit for using CloudNest? My niece wants to try it out and I'm not sure if she's old enough.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Are your support hours the same on holidays, or do you close?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"How do I change my email preferences so I only receive security alerts and not marketing newsletters?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Can you confirm the exact address of your headquarters? I'm planning a visit to Bengaluru and would like to know the office location for a potential partnership meeting.","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Hey, i keep getting spammy newsletters. how do i turn them off? wtf this app doesn't respect me","label":"general","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Can you explain how CloudNest handles data sharing with third parties? I'm concerned about privacy when I share folders.","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Kya aapke servers GDPR comply karte hain?","label":"general","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Where can I find the address of your corporate office for mailing a physical document?","label":"general","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"i got a reset link but it was expired. then app crashes when i log in. u can fix?","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"This is ridiculous. The app won't even open; it just shows a spinning wheel forever. And my account shows a charge for a Business plan even though I'm on free.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Whenever I try to grant the app photo permissions, it crashes immediately and goes back to the home screen.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Wtf, the app won't open! I double tap, nothing. And by the way, you guys overcharged me for a month that I never subscribed to. Fix this!","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"After the latest iOS update, the verification code SMS isn't coming through. I need to access my account urgently.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Mujhe loading screen par hi phasa mil raha hai, koi progress bar nahi aati, bas white blank dikha raha hai.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"The camera permission popup appears but after I grant access, the app crashes and I have to force close it.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Kya yeh bug hai? UI mein buttons thode overlap kar rahe hain, especially settings page par.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"app is so slow that i can't even open a file in a few seconds","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"App wont install on my android 9","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"i keep getting logged out of the desktop app while I'm editing documents. i lose my place and have to re-enter my credentials each time. fix this bug.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Attempted to install CloudNest on my old Android tablet (5.1) and it just says \"Device not supported\". Is there a version for older OS?","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"My recent upload of a 1 GB backup file is perpetually at 99% on the desktop client; the progress bar doesn't move and the file isn't available in my cloud.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"When I try to view a photo album on the web dashboard, the images load partially and then stop, showing a broken image icon for the rest of the photos.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"My files aren't syncing from my phone to my desktop after I added some new photos today. Any idea why?","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"when i try to access the shared link it shows 503 and nothing loads","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"the cloudnest site is not loading on Chrome, it just shows a blank page and I can't navigate to the upload section. I tried incognito but no different","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"When I attempt to log in on the iOS app, it displays a 404 error. I've restarted my phone but the issue persists.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"The search function is completely dead - it returns a blank page.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I keep getting a permission denied error when the app tries to access my camera to scan documents. It says \"Camera access is not allowed\" even though I've turned it on in Android settings.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"When I attempt to download my backup, the app freezes and I get a blank screen.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"The app asks for camera permission every time I open the scanner, and when I allow it, the scanner just shows a black screen.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Files I uploaded on my phone aren't showing up on my tablet, even after syncing.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"The 2FA push notification never registers, and I'm blocked from signing in.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Yeh kya? App mein navigation bar flicker kar raha hai, bilkul bhi stable nahi lag raha.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I'm hitting a 503 on the mobile app; it just stays on the splash screen.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I'm trying to log in on my iPad and the OTP field stays blank; I haven't gotten any code to my registered number even though my signal is strong.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"After granting camera permission, the app still shows 'cannot access camera' when I try to snap a photo.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"the screen flickers whenever i scroll through my folder list","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"After updating the Mac client, the application crashes instantly when I click the icon. No error message appears, just a black screen.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Even with my active plan, the search bar crashes whenever I type more than three letters.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"The upload screen in the Android app keeps crashing right after I hit 'Upload'. It just says 'Error' and disappears.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"This is ridiculous. I've been on the CloudNest website for the last ten minutes, and it keeps loading forever. It's stuck on the loading screen. I can't do anything, no uploads, no downloads. I need help!","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I'm not receiving the OTP when I try to verify my phone number.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I'm trying to export a folder as a zip, but the process just freezes at the progress bar. No error message appears.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Export feature gives me a generic 'failed' message","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I'm trying to log into my account, but it says my password is wrong even though I just typed it in correctly. I've reset my password twice and still get the same error. Why is this happening?!","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"The app asks for camera permission every time I try to share a file, and then crashes.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"My new Galaxy phone won't allow me to install the CloudNest app; it says it's not compatible. How can I get it?","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"after paying for pro plan app still lagging heavily","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"the website crashes when i try to upload","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"my app has been super slow lately, like every time i click a file it takes forever to load. it's like it's taking hours.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"my files stay stuck at syncing status","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Crashes on the 'Add New Device' screen every time","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"i am getting locked out after a few wrong passwords","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"hey, i keep getting a 401 error when i try to open the shared folder on my phone, any idea?","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"the download manager crashes with a 500 internal server error, lost my docs","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Every time I try to sign in on my new laptop, the app freezes on the authentication page and eventually closes, leaving me unable to access my files.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"when i type something in search nothing appears, maybe the index is corrupted?","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Just received a 404 while trying to open a shared folder from my phone.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Maine app install ki, lekin immediately 'this device is not compatible with CloudNest' message aata hai, despite phone being Android 11.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Why is my CloudNest app not loading? I can't even get to the login screen. I also noticed an extra ₹499 charge on my statement that I don't remember paying for.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I typed my password correctly but the system keeps rejecting it - what's going on?","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I cannot log in; after entering my email and password, the app flashes an error saying \"Incorrect password\" even though I haven't changed it.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"My iOS app is super laggy-every time I open a file, it takes minutes to start loading. This is getting ridiculous.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I'm trying to find a document using the search bar, but it keeps coming up empty. Could you check if something's wrong?","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I was using CloudNest on my Android 11 phone and after the recent update it just hangs on the login screen. I tried uninstalling and reinstalling, but it still fails to open.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"My two-factor authentication code is consistently marked as wrong, even after syncing the time.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"When I try to install the desktop client on my MacBook Air (M1), the installer quits with a \"not compatible\" message.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"u r u? i keep hitting 99% on upload and then nothing. u got any fix?","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"The document editor in the app crashes whenever I try to add a table, even though my Pro subscription is active.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"Whenever I try to upload a photo, the camera permission popup disappears and the upload fails.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I'm trying to install CloudNest on my Samsung S21 but it refuses to download. It keeps saying the app isn't supported.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"Hey, I'm trying to sign in but the app says my account is locked. I've just paid for the Basic plan and everything looks good on the billing page. Please fix this quickly.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"The login page on the iOS app shows a loading spinner forever after I enter my credentials, and eventually returns a password error.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"after the new version the app instantly closes","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"I opened CloudNest on my iPad (iOS 16.4) and navigated to the recent uploads page, but the screen stays blank and eventually the app crashes. This started after I tried to share a 2 GB video.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"pls fix the export feature, it shows an error code 401 and won't let me save","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"website not loading on chrome","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"My Android app keeps crashing right when I try to sync a folder. I get a crash report but nothing else.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"I'm losing my patience: the app keeps crashing on open, and I see a double charge for my monthly subscription that I didn't agree to. Please sort this out.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"i see a loading screen that doesn't go anywhere. i wait for 5 minutes and then it just shows a blank white page.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"I'm getting logged out of the web portal every 10 minutes while I'm trying to organize my folders. It says my session has expired even though I haven't closed the browser.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"Login karte hi 'account temporarily disabled' ka message aa raha hai, mujhe batao kya karna hai?","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}
+{"text":"i'm having a huge problem with the app - when I try to upload a 300MB file, it stops at 99% and then the app just crashes. also, i'm trying to export my docs to a zip but it gives an error. i can't use the app at all. pls fix quickly!","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-20b"}
+{"text":"Even though I entered the correct authenticator code, the app says it's invalid.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"I click to edit a file's description, but the screen blinks and then goes back to the file list.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-20b"}
+{"text":"The app crashes right after I enter my password on the login screen, so I never even get to the OTP step.","label":"technical","difficulty":"easy","model":"openai\/gpt-oss-120b"}
+{"text":"UI glitch se profile picture upload button disappear ho gaya, ab main apni photo set nahi kar sakta.","label":"technical","difficulty":"hard","model":"openai\/gpt-oss-120b"}

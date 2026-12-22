@@ -1,0 +1,251 @@
+id,text,label,difficulty,source,pred,confidence,latency_ms
+1,"Hey, did my ₹1,499 payment actually go through? The money has been deducted, but I haven't got any confirmation!",billing,easy,rewritten,billing,0.9999,3022.1
+2,"Your app is draining my battery even when I'm not actively using it. Please fix this shit!""",technical,easy,rewritten,technical,0.9966,2902.5
+3,I just updated the app and suddenly everything takes ages to load wtf this update sux I hate it fix it bye,technical,easy,rewritten,technical,0.9942,3180.2
+4,"Every time I open the dashboard, I get a damn 401 unauthorized error. What the hell is wrong?",technical,easy,rewritten,technical,0.9991,2776.8
+5,I can't take pictures because the app randomly loses camera permission. This is bullshit!,technical,easy,rewritten,technical,0.9962,2668.2
+6,"hacked?? cant get into my account, password changed by someone",technical,hard,rewritten,technical,0.9995,2612.1
+7,Can I pay through Google Pay or PhonePe? I prefer UPI.,billing,easy,rewritten,billing,1.0,2638.4
+8,How the hell do I change the app language to Hindi? I can't find the option anywhere!,general,easy,rewritten,general,1.0,2658.4
+9,Do you guys have a community forum where users can discuss stuff?,general,easy,rewritten,general,1.0,2608.1
+10,Login with Google is not working. Wtf is this..worst app,technical,easy,rewritten,technical,0.9974,2592.7
+11,Please tell me how to cancel this damn subscription before my next payment is deducted,billing,easy,rewritten,billing,0.9994,2607.0
+12,Where can I check my next billing date? I can't seem to find it anywhere,billing,easy,rewritten,billing,0.9993,2614.0
+13,I am not able to remove my saved credit card from my payment methods. Pls remove it,billing,easy,rewritten,billing,0.9853,2647.3
+14,"Every time I hit submit, the whole damn page goes blank. What the hell is happening?",technical,easy,rewritten,technical,0.9996,2642.4
+15,What's your company's official address? I need to send a legal notic,general,easy,rewritten,general,1.0,2595.6
+16,This started happening after the latest update. Now I can't even get into settings. What a mess!,technical,easy,rewritten,technical,0.9981,2622.1
+17,"I’ve restarted the app, but the stupid keyboard still covers the typing area. Getting fed up with this!",technical,easy,rewritten,technical,0.9872,2727.6
+18,"Do you guys accept PayPal, or do I have to use a credit card?",billing,easy,rewritten,billing,1.0,2581.5
+19,"WTF! I open the camera to take a picture, and the whole app just fucking closes.",technical,easy,rewritten,technical,0.9997,2615.5
+20,I'm so frustrated! The website keeps getting stuck while loading on my Mac's Safari browser.,technical,easy,rewritten,technical,0.979,2621.0
+21,I want to add my personal email as a backup. How do I do that?,general,easy,rewritten,general,1.0,2603.9
+22,"do u have an office near me, im in Pune",general,hard,rewritten,general,1.0,2586.4
+23,I'm seriously pissed off. You silently increased my subscription price and deducted more money from my account. I want an explanation and a refund!,billing,easy,rewritten,billing,0.9996,2655.8
+24,Can someone help me turn off auto-renewal? I don't want this subscription anymore.,billing,easy,rewritten,billing,0.997,2618.8
+25,Can't access my account anymore. It says too many login attempts. What am I supposed to do now?,technical,easy,rewritten,technical,0.9967,2614.9
+26, I wanna use my account on multiple devices. Is that allowed or not?,general,easy,rewritten,general,1.0,2596.9
+27,"card declined 3 times, tried 2 different cards",billing,hard,rewritten,billing,1.0,2585.0
+28,"Are there any hidden charges in the Pro plan, or is the price shown actually what I'll pay?",billing,easy,rewritten,billing,0.9999,2618.0
+29,Need to update my profile name ASAP. Where's that setting?,general,easy,rewritten,general,1.0,2601.1
+30,Unable to locate accessibility settings,general,easy,rewritten,general,0.9743,2558.0
+31,I synced everything and now half my files are fucking missing. What happened?,technical,easy,rewritten,technical,0.9996,2590.5
+32,How hard is it to keep my phone and laptop updated? Get your shit together!,technical,easy,rewritten,general,0.9997,2608.0
+33,payment ho gaya but subscription active nahi hua,billing,hard,rewritten,billing,1.0,2584.5
+34,Why does the app keep asking me to log in again and again??,technical,hard,rewritten,technical,0.9831,2585.8
+35,how to make account private,general,hard,rewritten,general,1.0,2561.6
+36,app hai ya sirf website??,general,easy,rewritten,general,0.9534,2579.1
+37,sir pls refund my money i didnt use the app even one time,billing,hard,rewritten,billing,1.0,2586.3
+38,wtf is this charge on my card,billing,hard,rewritten,billing,1.0,2568.1
+39,Do I get charged automatically every month once I subscribe?,billing,easy,rewritten,billing,0.9999,2586.2
+40,"I actually like the app, but there are a few things that need improvement. How can I share them?",general,easy,rewritten,general,1.0,2623.4
+41,white screen,technical,hard,rewritten,technical,0.9995,2567.6
+42,Why the hell am I losing money on currency conversion? Fix your damn billing system!,billing,easy,rewritten,billing,0.9999,2603.2
+43,my subscription renewed automatically even though I turned off auto renew in settings,billing,hard,rewritten,billing,0.9995,2598.8
+44,pics not loading in chat wtf,technical,easy,rewritten,technical,0.9996,2586.3
+45,what do u guys even do,general,hard,rewritten,general,0.9998,2591.2
+46,"I've checked my inbox several times, but there's no receipt for my yearly purchase",billing,easy,rewritten,billing,0.9997,2614.5
+47,"Everything looks fine until I start scrolling, then the whole screen begins flickering",technical,easy,rewritten,technical,0.9991,2594.4
+48,This is getting ridiculous. How long are your servers going to remain unavailable?,technical,easy,rewritten,general,0.9636,2592.4
+49,Where can I download my payment receipt? I need it in my email.,billing,easy,rewritten,billing,0.9988,2682.4
+50,Tamil la support iruka? Need help.,general,easy,rewritten,general,0.9999,2587.8
+51,audio lagging behind video again wtf,technical,easy,rewritten,technical,0.9983,2585.3
+52,Every notification comes twice on my phone. ,technical,easy,rewritten,technical,0.999,2579.6
+53,cant loggin keeps sayin wrong pasword,technical,hard,rewritten,technical,0.9994,2583.5
+54,Tried syncing 10 times... still nothing!,technical,easy,rewritten,technical,0.9996,2587.3
+55,Are you kidding me? Another price hike? I'm honestly tired of this crap.,billing,easy,rewritten,billing,0.9995,2607.0
+56,Do you offer any flexible payment options for the annual plan?,billing,easy,rewritten,billing,0.9999,2590.2
+57,where's the setting to change my name?? have looked everywhere,general,hard,rewritten,general,1.0,2590.2
+58,charged twice and the app is also a bit slow,billing,hard,rewritten,billing,0.9973,2582.3
+59,I'm based in Mumbai. Is there a local support team I can contact?,general,easy,rewritten,general,1.0,2582.7
+60,Why the hell am I still being charged? I already cancelled my subscription!,billing,easy,rewritten,billing,1.0,2588.8
+61,We have 50 employees joining. Do we need to pay for all accounts upfront?,billing,easy,rewritten,billing,0.9972,2625.8
+62,"opy-paste suddenly stopped working. I've tried everything, but nothing helps.",technical,easy,rewritten,technical,0.9996,2611.1
+63,Why does your website keep logging me out every time I open a new tab? This is so annoying!,technical,easy,rewritten,technical,0.9613,2611.6
+64,My calendar isn't loading at all. It's just a white screen. Can someone fix this?,technical,easy,rewritten,technical,0.9995,2613.0
+65,"mera naam profile me galat likha hai, kaise change karu?",general,hard,rewritten,general,0.9999,2579.6
+66,Why the hell is there a pending charge from you? I didn't buy anything!,billing,easy,rewritten,billing,1.0,2608.1
+67,How can I flag a user who's using abusive language?,general,easy,rewritten,general,1.0,2588.4
+68,"I was charged Rs 499 on 2nd Nov and again on 3rd Nov, order ID 88213. I was not even notified abt this. Pls give me a call and explain me. I want clarification right away",billing,easy,rewritten,billing,0.9999,2786.6
+69,I want to use the app privately without anyone seeing my activity. How do I do that?,general,easy,rewritten,general,1.0,2600.1
+70,I need the October payment bill. It would be great if u can mail me the same,billing,easy,rewritten,billing,0.9999,2628.8
+71,charged twice and now the app won't even open,technical,hard,rewritten,billing,0.8038,2585.3
+72,"Since the update everything is slow, also what are your office hours?",technical,hard,rewritten,general,0.9978,2609.3
+73,How quickly do you usually reply to support emails? As I am mailing you people from last 3 days but still there is no response,general,easy,rewritten,general,1.0,2668.0
+74,I forgot my password and the reset link isn't arriving. I tried numerous times but still its not working. Wtf is this?,technical,easy,rewritten,technical,0.9992,2651.7
+75,OTP nahi aa raha,technical,hard,original,technical,0.9984,2563.7
+76,I want to know what you do with my chats and photos,general,hard,original,general,1.0,2590.9
+77,Can I get my money back?,billing,easy,original,billing,1.0,2582.8
+78,Can I change the time zone in my account settings?,general,easy,original,general,1.0,2584.8
+79,How do I change my email address?,general,easy,original,general,1.0,2568.6
+80,promo code not working at checkout,billing,hard,original,billing,1.0,2574.6
+81,What is your refund policy?,billing,hard,original,billing,1.0,2573.2
+82,Why was I charged a late payment fee?,billing,easy,original,billing,1.0,2587.6
+83,I paid for premium and the app crashes whenever I open the premium features,technical,hard,original,technical,0.9668,2591.5
+84,Is there a discount if I pay yearly instead of monthly?,billing,easy,original,billing,1.0,2593.0
+85,How do I make my profile private?,general,easy,original,general,1.0,2574.3
+86,want to delete my acount permanantly and also want refund,general,hard,original,general,0.9999,2591.4
+87,invoice,billing,hard,original,billing,1.0,2571.5
+88,"I cancelled within the 7-day window, when do I get my money back?",billing,easy,original,billing,0.9999,2623.6
+89,I want a refund for last month's subscription,billing,easy,original,billing,1.0,2584.4
+90,Do you share my data with third parties?,general,easy,original,general,1.0,2580.4
+91,What are your customer support hours?,general,easy,original,general,1.0,2590.3
+92,Do you have an affiliate program?,general,easy,original,billing,0.8226,2594.9
+93,Do you offer EMI options for the annual plan?,billing,easy,original,billing,1.0,2612.2
+94,The download button doesn't do anything when I click it,technical,easy,original,technical,0.9994,2679.9
+95,How long has your company been in business?,general,easy,original,billing,0.8365,2630.0
+96,I can't find the cancel subscription button anywhere,billing,hard,original,billing,0.9968,2581.9
+97,Please explain the charges on my latest invoice,billing,easy,original,billing,1.0,2596.5
+98,When I tap 'My Orders' the app closes,technical,easy,original,technical,0.9971,2632.6
+99,How do I deactivate my account temporarily?,general,easy,original,general,1.0,2575.1
+100,How do I change the email address where I receive notifications?,general,easy,original,general,1.0,2599.0
+101,"The app won't install on my phone, it says device not compatible",technical,easy,original,technical,0.9997,2612.0
+102,I keep getting 'session expired' even right after logging in,technical,easy,original,technical,0.9988,2604.4
+103,How do I switch my account from personal to business type?,general,easy,original,general,1.0,2591.4
+104,Where can I find the user guide?,general,easy,original,general,1.0,2577.2
+105,what languages does ur support speak,general,hard,original,general,1.0,2584.9
+106,How much will I be charged when my trial ends?,billing,easy,original,billing,1.0,2595.1
+107,Chat messages are showing up out of order,technical,easy,original,technical,0.9949,2571.4
+108,What is your privacy policy regarding my data?,general,easy,original,general,1.0,2581.4
+109,Uploads larger than 10 MB just fail,technical,easy,original,technical,0.9984,2611.4
+110,"My invoice shows the wrong company GST number, can you reissue it?",billing,easy,original,billing,1.0,2594.7
+111,What is your policy on posting copyrighted content?,general,easy,original,general,1.0,2587.3
+112,not working,technical,hard,original,technical,0.9984,2555.1
+113,why so expensive,billing,hard,original,billing,1.0,2555.3
+114,How do I change my date of birth on my profile?,general,easy,original,general,1.0,2593.6
+115,Are you GDPR compliant?,general,easy,original,general,1.0,2563.4
+116,How do I enable two-factor authentication?,general,hard,original,general,1.0,2575.3
+117,How do I log out from all my devices?,general,hard,original,general,1.0,2592.9
+118,The desktop app shows a white screen on Windows 11,technical,easy,original,technical,0.9997,2607.4
+119,How do I update my card details for auto-renewal?,billing,easy,original,billing,0.9983,2595.1
+120,app crash,technical,hard,original,technical,0.9993,2558.9
+121,The app shows the wrong time on all my events,technical,easy,original,technical,0.9967,2588.4
+122,Where can I find your community guidelines?,general,easy,original,general,1.0,2576.7
+123,How do I change my profile picture?,general,easy,original,general,1.0,2571.8
+124,Is support available on weekends?,general,easy,original,general,1.0,2580.7
+125,The upload progress bar gets stuck at 99%,technical,easy,original,technical,0.9996,2584.8
+126,my paymnt failed but monye got deducted from acount,billing,hard,original,billing,1.0,2598.5
+127,Is my data stored in India?,general,easy,original,general,1.0,2581.0
+128,What are your holiday hours this December?,general,easy,original,general,1.0,2567.7
+129,Who founded your company?,general,easy,original,general,1.0,2563.5
+130,The 'forgot password' button doesn't do anything,technical,easy,original,technical,0.9972,2582.4
+131,Export to PDF produces a blank file,technical,easy,original,technical,0.9991,2579.9
+132,"The app is using 3 GB of storage on my phone, that seems like a bug",technical,easy,original,technical,0.9865,2628.4
+133,charged,billing,hard,original,billing,1.0,2542.0
+134,Is it safe to use your app? I heard there was a data leak,general,hard,original,general,1.0,2592.0
+135,Is your office closed on Diwali?,general,easy,original,general,1.0,2577.0
+136,I need a refund for a duplicate transaction on 3rd November,billing,easy,original,billing,1.0,2589.5
+137,Is your service available in Bangladesh?,general,easy,original,general,1.0,2586.3
+138,"After updating to the latest version, the app won't open at all",technical,easy,original,technical,0.9995,2589.2
+139,Tapping the share button crashes the app,technical,easy,original,technical,0.9997,2579.9
+140,What is your data retention policy?,general,easy,original,general,1.0,2598.1
+141,My uploaded photos look blurry and compressed,technical,easy,original,technical,0.9979,2575.7
+142,How do I change the card used for my subscription?,billing,easy,original,billing,0.9996,2608.8
+143,The refund you promised last week still hasn't arrived,billing,easy,original,billing,1.0,2589.3
+144,my profile is showing someone else's name and photo,technical,hard,original,general,0.9952,2599.2
+145,I'm getting a 'something went wrong' message on the home screen,technical,easy,original,technical,0.9987,2582.3
+146,"you guys are thieves, give back my 999",billing,hard,original,billing,0.994,2586.7
+147,is ur support 24/7,general,hard,original,general,1.0,2574.5
+148,Can I delete my account permanently?,general,easy,original,general,1.0,2580.4
+149,I want to switch from monthly to annual billing,billing,easy,original,billing,0.9992,2578.6
+150,"I have been a loyal customer for three years and honestly I am disappointed with how things have gone lately. The app used to be great, support used to reply fast, and now nobody answers anything. Anyway the real reason I am writing is that you took money from my account for a plan I never asked for.",billing,hard,original,billing,0.8645,2838.4
+151,Who do I contact for partnership or media enquiries?,general,easy,original,general,1.0,2582.1
+152,Every time I open the app it asks me to log in again,technical,easy,original,technical,0.9985,2587.0
+153,"bought premium yesterday, still showing free plan",billing,hard,original,billing,0.9997,2570.8
+154,Where is your company headquartered?,general,easy,original,general,1.0,2582.5
+155,Pages take more than 30 seconds to load,technical,easy,original,technical,0.9995,2586.9
+156,"the payment page doesn't load, just keeps spinning forever",technical,hard,original,technical,0.997,2589.0
+157,I have been trying to reach a human for three days now. Your chatbot keeps going in circles and nobody replies to my emails. I just want a phone number where I can talk to a real person.,general,hard,original,general,1.0,2709.5
+158,The app crashes when I rotate my phone to landscape,technical,easy,original,technical,0.9989,2578.1
+159,What happens to my money if I cancel halfway through the annual plan?,billing,easy,original,billing,0.9999,2591.0
+160,can't reset my password,technical,hard,original,technical,0.998,2561.0
+161,Why is there an extra charge of 99 rupees on my statement?,billing,easy,original,billing,1.0,2583.6
+162,kitna lagega yearly plan ka?,billing,hard,original,billing,0.9998,2586.7
+163,Do you charge extra for adding more team members?,billing,easy,original,billing,0.9989,2584.7
+164,Push notifications stopped working on my Android phone,technical,easy,original,technical,0.999,2632.5
+165,Dark mode doesn't apply on some screens,technical,easy,original,general,0.5609,2580.3
+166,I was charged full price even though the website showed a 50% off offer,billing,easy,original,billing,1.0,2611.2
+167,The app freezes on the loading screen,technical,easy,original,technical,0.9997,2578.8
+168,it keeps saying network error but my internet is fine,technical,hard,original,technical,0.9977,2587.6
+169,I get a 404 error when I click the link in your email,technical,easy,original,technical,0.9989,2579.9
+170,Can I change my registered address in my profile?,general,easy,original,general,1.0,2588.1
+171,How do I change my username?,general,easy,original,general,1.0,2578.9
+172,Our company needs the invoice addressed to our business name,billing,easy,original,billing,0.9997,2589.0
+173,How do I unsubscribe from your newsletter?,general,hard,original,general,1.0,2569.4
+174,How do I download a copy of all my data?,general,easy,original,general,1.0,2615.8
+175,how much is the pro plan?,billing,hard,original,billing,0.9999,2576.7
+176,Why didn't my referral credit get applied to this month's bill?,billing,easy,original,billing,0.9999,2611.6
+177,How can I contact your support team by phone?,general,easy,original,general,1.0,2580.1
+178,Can I transfer my account to another person?,general,easy,original,general,1.0,2579.0
+179,Can I get a partial refund since I only used the service for 3 days?,billing,easy,original,billing,1.0,2636.9
+180,How do I apply a gift card to my subscription?,billing,easy,original,billing,1.0,2579.8
+181,error,technical,hard,original,technical,0.9585,2552.9
+182,Videos keep buffering even on fast wifi,technical,easy,original,technical,0.9996,2575.2
+183,can't log in to update my billing address,technical,hard,original,technical,0.9967,2592.0
+184,my account says it doesn't exist but I've been using it for a year,technical,hard,original,technical,0.8757,2595.2
+185,Do you have any offers going on right now?,billing,hard,original,billing,0.9957,2581.5
+186,I can't attach images to my messages anymore,technical,easy,original,technical,0.9942,2593.5
+187,I was billed for the family plan but I only signed up for the individual plan,billing,easy,original,billing,0.9999,2586.0
+188,I get logged out every few minutes,technical,easy,original,technical,0.9992,2602.7
+189,What's the price difference between the basic and pro plans?,billing,easy,original,billing,0.9999,2607.9
+190,Search results take forever to appear,technical,easy,original,technical,0.9958,2573.9
+191,My saved drafts were deleted after the app restarted,technical,easy,original,technical,0.9989,2586.6
+192,Can I have two accounts with the same email?,general,easy,original,general,1.0,2581.9
+193,My free trial ended and I was charged without any reminder,billing,easy,original,billing,1.0,2588.8
+194,"paise do baar kat gaye, refund kab milega?",billing,hard,original,billing,1.0,2582.2
+195,What is your company's mission?,general,easy,original,general,1.0,2583.7
+196,I keep getting error code 503 when I try to upload a file,technical,easy,original,technical,0.9996,2596.2
+197,I'm not receiving the OTP to log in,technical,easy,original,technical,0.9996,2589.2
+198,Where can I download all my past invoices?,billing,easy,original,billing,0.9993,2585.6
+199,The search bar returns no results even for things I know exist,technical,easy,original,technical,0.9996,2587.9
+200,office kab khulta hai?,general,hard,original,billing,0.6689,2586.9
+201,How do I change my password from inside settings?,general,hard,original,general,1.0,2600.2
+202,"I can't log in, it says invalid password but I'm sure it's correct",technical,easy,original,technical,0.9995,2613.7
+203,What is the minimum age to create an account?,general,easy,original,general,1.0,2577.3
+204,contact no,general,hard,original,general,1.0,2558.8
+205,Can I pay for 10 user licenses on a single invoice?,billing,easy,original,billing,1.0,2582.8
+206,Can I schedule a call with your team?,general,easy,original,general,1.0,2581.1
+207,The app has been extremely slow since the last update,technical,easy,original,technical,0.9983,2592.3
+208,where r u guys based,general,hard,original,general,1.0,2586.2
+209,What email address should I use for complaints?,general,easy,original,general,1.0,2638.7
+210,Is there any refund if I downgrade my plan?,billing,easy,original,billing,0.9999,2618.4
+211,What happens to inactive accounts?,general,easy,original,general,1.0,2597.7
+212,How do I set my notification preferences?,general,easy,original,general,1.0,2568.5
+213,I was charged twice this month,billing,easy,original,billing,1.0,2580.0
+214,Do you have a WhatsApp support number?,general,easy,original,general,1.0,2576.2
+215,error message says my card was declined,billing,hard,original,billing,1.0,2601.1
+216,login nhi ho raha,technical,hard,original,technical,0.9996,2563.7
+217,The app has been stuck on 'Updating...' for an hour,technical,easy,original,technical,0.9992,2630.3
+218,I want to cancel my plan and get a prorated refund,billing,easy,original,billing,0.9998,2595.0
+219,The password reset link says expired as soon as I click it,technical,easy,original,technical,0.9979,2592.9
+220,Can I change my email? also the app is a bit laggy sometimes,general,hard,original,general,1.0,2609.4
+221,How do I update the phone number on my profile?,general,easy,original,general,1.0,2582.8
+222,"I don't usually write to support. I've used your app for years and recommended it to all my friends, but this week has been a nightmare. I had an important meeting and needed my notes, and every time I tap the notes tab the whole thing just closes.",technical,hard,original,technical,0.5057,2836.1
+223,Are you hiring? Where can I see job openings?,general,easy,original,general,1.0,2590.2
+224,"I paid for a year upfront, why am I being charged monthly as well?",billing,easy,original,billing,1.0,2594.2
+225,The reports page shows data from last month instead of today,technical,easy,original,technical,0.9687,2590.6
+226,Do I need to verify my email to use the app?,general,hard,original,general,1.0,2601.3
+227,the app is sooo slowwww,technical,hard,original,technical,0.9991,2603.0
+228,Fingerprint login stopped working after the update,technical,easy,original,technical,0.9993,2582.8
+229,Can you refund me to my UPI ID instead of my card?,billing,easy,original,billing,1.0,2611.3
+230,My company was charged for 15 seats but we only have 10 users,billing,easy,original,billing,1.0,2617.7
+231,"I'd like a refund, I bought the wrong plan by mistake",billing,easy,original,billing,1.0,2594.6
+232,Can I get a GST invoice for my company?,billing,easy,original,billing,0.9999,2672.3
+233,What payment methods do you accept?,billing,easy,original,billing,1.0,2590.5
+234,My two-factor authentication code is always rejected,technical,easy,original,technical,0.9985,2584.1
+235,app baar baar band ho raha hai,technical,hard,original,technical,0.9979,2607.7
+236,Does the subscription price include tax?,billing,easy,original,billing,0.9999,2588.5
+237,"Voice messages won't play, they just show a loading spinner",technical,easy,original,technical,0.9996,2606.0
+238,timings?,general,hard,original,general,0.9992,2563.8
+239,"can my kid use the app, he is 12",general,hard,original,general,1.0,2600.1
+240,Do you have an office in Bangalore?,general,easy,original,general,1.0,2588.3
+241,Will I be charged immediately if I upgrade in the middle of the month?,billing,easy,original,billing,0.9999,2600.9
+242,Do you have a live chat option?,general,easy,original,general,1.0,2582.4
+243,Can I change my billing date to the 1st of every month?,billing,easy,original,billing,0.9994,2643.2
+244,Is VAT included in the price for customers in the UK?,billing,easy,original,billing,0.9999,2599.2
+245,refund??,billing,hard,original,billing,1.0,2569.2
+246,upgraded to pro but my storage limit is still 5GB,billing,hard,original,billing,0.9997,2610.0
+247,Where can I read your terms of service?,general,easy,original,general,1.0,2612.7
+248,How long does a refund take to reach my bank account?,billing,easy,original,billing,1.0,2597.4
+249,Is there a student discount on subscriptions?,billing,easy,original,billing,0.9998,2583.1
+250,Your app is garbage. Fix it.,technical,hard,original,technical,0.9926,2582.3
