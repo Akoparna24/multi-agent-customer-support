@@ -1,0 +1,52 @@
+{
+  "val_mistakes_finetuned": 2,
+  "threshold_val_chosen": 0.0,
+  "threshold_deploy": 0.97,
+  "cross_validation_on_test": {
+    "accuracy_mean": 0.9802,
+    "to_claude_mean": 0.1169,
+    "thresholds_chosen": {
+      "0.0": 1,
+      "0.55": 3,
+      "0.7": 1,
+      "0.85": 40,
+      "0.97": 47,
+      "1.01": 8
+    }
+  },
+  "test": {
+    "finetuned_only": {
+      "threshold": 0.0,
+      "accuracy": 0.96,
+      "to_claude": 0.0,
+      "latency_ms_p50": 160.3,
+      "latency_ms_mean": 163.1,
+      "cost_usd_per_1k": 0.0
+    },
+    "claude_v2_only": {
+      "threshold": 1.01,
+      "accuracy": 0.976,
+      "to_claude": 1.0,
+      "latency_ms_p50": 617.1,
+      "latency_ms_mean": 653.7,
+      "cost_usd_per_1k": 0.3175
+    },
+    "hybrid_t0.0_val_chosen": {
+      "threshold": 0.0,
+      "accuracy": 0.96,
+      "to_claude": 0.0,
+      "latency_ms_p50": 160.3,
+      "latency_ms_mean": 163.1,
+      "cost_usd_per_1k": 0.0
+    },
+    "hybrid_t0.97_deploy": {
+      "threshold": 0.97,
+      "accuracy": 0.988,
+      "to_claude": 0.06,
+      "latency_ms_p50": 160.8,
+      "latency_ms_mean": 202.2,
+      "cost_usd_per_1k": 0.019
+    }
+  },
+  "note": "Test latency combines the container run with Claude's saved latencies (Dec 11 run)."
+}
