@@ -6,6 +6,7 @@ from rich.console import Console
 import weaviate.classes.config as wc
 from src.config import WEAVIATE_URL, WEAVIATE_API_KEY
 from urllib.parse import urlparse
+import time
 
 load_dotenv()
 console = Console()
@@ -23,10 +24,25 @@ def get_weaviate_client():
                                          in Docker, or http://localhost:8080)
     """
     if WEAVIATE_API_KEY:
-        client = weaviate.connect_to_weaviate_cloud(
-            cluster_url=os.getenv("WEAVIATE_URL"),
-            auth_credentials=AuthApiKey(os.getenv("WEAVIATE_API_KEY"))
-        )
+        # Same values everywhere: from Streamlit secrets or .env (via src/config.py)
+        cluster_url = WEAVIATE_URL.strip()
+        api_key = WEAVIATE_API_KEY.strip()
+        # A free cloud cluster that was idle can answer 503 for a short while
+        # as it wakes up: retry for about a minute instead of crashing.
+        attempts = 6
+        for attempt in range(1, attempts + 1):
+            try:
+                client = weaviate.connect_to_weaviate_cloud(
+                    cluster_url=cluster_url,
+                    auth_credentials=AuthApiKey(api_key),
+                )
+                break
+            except Exception as e:
+                if attempt == attempts:
+                    raise
+                console.print(f"[yellow]Weaviate not ready ({type(e).__name__}), "
+                              f"retrying in 10 s ({attempt}/{attempts - 1})[/yellow]")
+                time.sleep(10)
         console.print("Weaviate connected!")
     else:
         url = urlparse(WEAVIATE_URL)
