@@ -13,6 +13,11 @@ class SupportState(TypedDict):
     escalated  : bool
     agent_used : str
     context    : list
+    # Hybrid router (set by the supervisor)
+    latest_message        : str     # the newest customer message only (for the fine-tuned model)
+    classified_by         : str     # "finetuned" or "claude"
+    classifier_confidence : float   # the fine-tuned model's confidence (None if not asked)
+    route_reason          : str
 
 # ── Routing functions ─────────────────────────────────────────────────────────
 def route_to_agent(state: SupportState) -> str:

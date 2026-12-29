@@ -92,6 +92,7 @@ if prompt := st.chat_input("Type your question here..."):
         with st.spinner("Looking into this for you..."):
             result = support_graph.invoke({
                 "ticket":     full_ticket,
+                "latest_message": prompt,
                 "category":   "",
                 "answer":     "",
                 "confidence": 0.0,
@@ -108,6 +109,9 @@ if prompt := st.chat_input("Type your question here..."):
 
         response = f"**{department}**\n\n{result['answer']}"
         st.markdown(response)
+        router_label = ("fine-tuned model" if result.get("classified_by") == "finetuned"
+                        else "Claude")
+        st.caption(f"Routed by {router_label} · {result.get('route_reason', '')}")
 
     st.session_state.messages.append({
         "role":    "assistant",
