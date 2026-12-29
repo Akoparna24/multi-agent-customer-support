@@ -72,6 +72,25 @@ services:
       retries: 20
     restart: unless-stopped
 
+  classifier:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: >
+      -hf Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-GGUF
+      -hff cloudnest-classifier-q8_0.gguf
+      -t 4 -ngl 0 -c 1024
+    environment:
+      LLAMA_CACHE: /models
+    volumes:
+      - classifier-models:/models
+    ports:
+      - "8090:8080"
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8080/health" ]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
   # 4. The Streamlit app (reaches Weaviate and Supabase only through MCP)
   app:
     build: .
@@ -79,6 +98,7 @@ services:
     env_file: .env
     environment:
       MCP_SERVER_URL: http://mcp-server:8000/mcp   # "mcp-server" = the service name above
+      CLASSIFIER_URL: http://classifier:8080
     ports:
       - "8501:8501"
     depends_on:
@@ -88,3 +108,4 @@ services:
 
 volumes:
   weaviate-data:
+  classifier-models:
