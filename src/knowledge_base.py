@@ -26,7 +26,10 @@ def get_weaviate_client():
     if WEAVIATE_API_KEY:
         # Same values everywhere: from Streamlit secrets or .env (via src/config.py)
         cluster_url = WEAVIATE_URL.strip()
-        api_key = WEAVIATE_API_KEY.strip()
+        api_key = WEAVIATE_API_KEY.strip().strip('"').strip("'")
+        # Safe fingerprint (never the whole key): helps check WHICH key is in use
+        console.print(f"Weaviate: {cluster_url[:20]}... key ...{api_key[-4:]} "
+                      f"({len(api_key)} chars)")
         # A free cloud cluster that was idle can answer 503 for a short while
         # as it wakes up: retry for about a minute instead of crashing.
         attempts = 6
