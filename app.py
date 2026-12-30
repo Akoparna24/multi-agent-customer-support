@@ -23,7 +23,7 @@ Decide if this is:
 A) A genuine support ticket that needs to be routed to a specialist
 B) A casual conversational reply (like greetings, thanks, yes/no responses, goodbye)
 
-If A — reply with exactly: TICKET
+If A — reply with only the single word TICKET, with nothing before or after it
 If B — reply with a short, friendly conversational response (1-2 sentences max)"""
 
     response = anthropic_client.messages.create(
@@ -34,7 +34,7 @@ If B — reply with a short, friendly conversational response (1-2 sentences max
 
     reply = response.content[0].text.strip()
 
-    if reply.upper() == "TICKET":
+    if reply.upper().startswith("TICKET"):
         return True, ""
     return False, reply
 
@@ -92,6 +92,7 @@ if prompt := st.chat_input("Type your question here..."):
         with st.spinner("Looking into this for you..."):
             result = support_graph.invoke({
                 "ticket":     full_ticket,
+                "latest_message": prompt,
                 "category":   "",
                 "answer":     "",
                 "confidence": 0.0,
@@ -108,6 +109,9 @@ if prompt := st.chat_input("Type your question here..."):
 
         response = f"**{department}**\n\n{result['answer']}"
         st.markdown(response)
+        router_label = ("fine-tuned model" if result.get("classified_by") == "finetuned"
+                        else "Claude")
+        st.caption(f"Routed by {router_label} · {result.get('route_reason', '')}")
 
     st.session_state.messages.append({
         "role":    "assistant",

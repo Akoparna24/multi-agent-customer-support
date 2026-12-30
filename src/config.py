@@ -31,3 +31,7 @@ WEAVIATE_URL = get_secret("WEAVIATE_URL")
 WEAVIATE_API_KEY = get_secret("WEAVIATE_API_KEY", required=False)
 SUPABASE_URL = get_secret("SUPABASE_URL")
 SUPABASE_KEY = get_secret("SUPABASE_KEY")
+
+# Where the MCP server runs. Default: on this machine.
+# In Docker Compose this is http://mcp-server:8000/mcp
+MCP_SERVER_URL = get_secret("MCP_SERVER_URL", required=False) or "http://localhost:8000/mcp"

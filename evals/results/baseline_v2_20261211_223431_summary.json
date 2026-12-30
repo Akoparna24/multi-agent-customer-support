@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-12-11T22:34:31",
+  "model": "claude-haiku-4-5",
+  "prompt_version": "v2",
+  "n_tickets": 10,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "accuracy_by_difficulty": {
+    "easy": 1.0,
+    "hard": 1.0
+  },
+  "accuracy_by_source": {
+    "rewritten": 1.0
+  },
+  "invalid_or_error_rate": 0.0,
+  "latency_ms_p50": 646.2,
+  "latency_ms_p95": 797.8,
+  "avg_input_tokens": 304.8,
+  "avg_output_tokens": 4.0,
+  "cost_usd_per_1k_tickets": 0.3248,
+  "per_class": {
+    "billing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "technical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "general": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "billing",
+      "technical",
+      "general"
+    ],
+    "matrix": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  }
+}

@@ -8,7 +8,7 @@ compared against these numbers.
 
 - **Model:** `claude-haiku-4-5`, current prompt (v1), default temperature
 - **Test set:** `evals/data/test_set.csv`, 250 tickets (183 easy, 67 hard).
-  193 written with AI help, 75 rewritten by hand in a casual, angrier style
+  176 written with AI help, 74 rewritten by hand in a casual, angrier styl
   (marked in the `source` column); all labels reviewed by hand. Labelled using `evals/LABELING_GUIDELINES.md`.
 - **Runs:** 3 (accuracy from run 1; latency and consistency from all runs)
 - **Script:** `python evals/run_baseline.py --runs 3`
